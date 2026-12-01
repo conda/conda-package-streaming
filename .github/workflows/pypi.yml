@@ -39,7 +39,7 @@ jobs:
         run: |
           ls -alh
           python -m pip install *.whl
-          pipx run --spec twine==6.2.0 twine check *
+          pipx run --spec twine==7.0.0 twine check *
 
       - name: Upload distributions 📦
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
