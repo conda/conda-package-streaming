@@ -59,10 +59,10 @@ jobs:
           cat ~/.condarc
           echo "conda_pkgs_dir"
           ls /home/runner/conda_pkgs_dir
-          echo "miniconda/pkgs"
-          ls /usr/share/miniconda/pkgs
+          echo "conda base/pkgs"
+          ls "$(conda info --base)/pkgs"
           echo "test_env"
-          ls /usr/share/miniconda/envs/test_env
+          ls "$CONDA_PREFIX"
           pytest
 
   analyze:
